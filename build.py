@@ -41,13 +41,15 @@ for l,t in T.items():
 <title>{t['title']}</title>
 <meta name="description" content="{e(t['desc'])}">
 <meta name="theme-color" content="#232858">
+<link rel="icon" href="{r}favicon.ico" sizes="32x32">
 <link rel="icon" href="{r}icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{r}apple-touch-icon.png">
 <link rel="alternate" hreflang="{t['olang']}" href="{t['other']}">
 <link rel="stylesheet" href="{r}style.css">
 </head>
 <body>
 <div class="sky">
-<header class="in bar"><b>CMA Technology</b>
+<header class="in bar"><img class="logo" src="{r}logo.svg" width="860" height="244" alt="CMA Technology">
 <nav><a href="#ezangah">{t['nav'][0]}</a><a href="#contact">{t['nav'][1]}</a><a href="{t['other']}" lang="{t['olang']}">{t['olabel']}</a></nav></header>
 {TOWN}
 <div class="in hero">
