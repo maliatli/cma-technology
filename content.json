@@ -1,0 +1,1346 @@
+{
+ "tr": {
+  "title": "Ezangâh: Namaz Vakitleri, Ezan",
+  "short": "Namaz vakti ve ezan bildirimi, kıble pusulası, Kur'an, imsakiye. Reklamsız.",
+  "intro": [
+   "Ezangâh, namaz vakitlerini sade bir ekranda gösteren, reklamsız ve hesap istemeyen bir namaz vakti uygulamasıdır. Türkiye'de ilçenizin namaz vakitleri Diyanet İşleri Başkanlığı'nın yayımladığı tablodan gelir; yurt dışında bulunduğunuz ülkenin hesaplama yöntemi kullanılır. Ezan vakti girdiğinde sesli ya da sessiz bildirim alırsınız."
+  ],
+  "sections": [
+   {
+    "head": "NAMAZ VAKİTLERİ VE EZAN BİLDİRİMİ",
+    "items": [
+     "Sıradaki vakte geri sayım: imsak, güneş, öğle, ikindi, akşam ve yatsı bir arada",
+     "Her vakit için ayrı seçim: ezan sesiyle, sessiz ya da kapalı",
+     "Vakitten önce hatırlatma (varsayılan 45 dakika) ve kamet hatırlatması",
+     "Tam ezan, kısa ezan, ney, kanun ve arp sesleri; isterseniz telefonunuzdaki kendi sesiniz",
+     "Caminize göre vakitleri dakika dakika ayarlama",
+     "Vakitler bir kez indikten sonra internet olmadan da görünür",
+     "Yurt dışında Diyanet'in o ülke için yayımladığı vakit tablosunu da seçebilirsiniz"
+    ]
+   },
+   {
+    "head": "WİDGET VE BİLDİRİM PANELİ",
+    "items": [
+     "Ana ekran için büyük ve küçük namaz vakti widget'ı",
+     "Bildirim panelinde geri sayım ve altı vakit; uygulamayı açmanız gerekmez"
+    ]
+   },
+   {
+    "head": "KUR'AN-I KERİM",
+    "items": [
+     "Mushaf görünümü, sure ve cüz listesi, ada göre arama",
+     "Türkçe mealler ve tefsir, kelime kelime anlam",
+     "Sureleri dinleme; arka planda ve kilit ekranında da çalar",
+     "İnternetsiz okumak için sayfaları indirme",
+     "Hatim planı: süreyi seçin, günlük sayfa payınızı görün",
+     "Ayetlere not alma; cuma günü Kehf suresi hatırlatması"
+    ]
+   },
+   {
+    "head": "KIBLE PUSULASI",
+    "items": [
+     "Ne kadar döneceğinizi söyler, kıbleye dönünce titreşir",
+     "Kıble açısı, Mekke'ye uzaklık ve kıble saati"
+    ]
+   },
+   {
+    "head": "RAMAZAN VE İMSAKİYE",
+    "items": [
+     "İmsakiye, iftara ve sahura geri sayım",
+     "Sahur hatırlatması, iftar duası ve oruç takibi",
+     "Kandiller, bayramlar ve diğer dini günler; hicri takvim"
+    ]
+   },
+   {
+    "head": "NAMAZ TAKİBİ, KAZA NAMAZI VE ZİKİRMATİK",
+    "items": [
+     "Kıldığınız namazları işaretleyin, serinizi ve aylık istatistiğinizi görün",
+     "Kaza namazı ve oruç sayacı: toplu ekleyin, kıldıkça düşün",
+     "Zikirmatik: 33, 99 ya da sınırsız; namaz sonrası tesbihat",
+     "Günün ayeti, günün esması ve Esmaü'l-Hüsna listesi",
+     "Zekât hesaplama ve hicri tarih çevirici"
+    ]
+   },
+   {
+    "head": "GİZLİLİK",
+    "items": [
+     "Reklam ve izleyici yok, hesap açmak gerekmez",
+     "Namaz kayıtlarınız telefonunuzda kalır, bize gönderilmez",
+     "Vakit ve hava durumu servislerine yalnızca yaklaşık konum gider; isterseniz konum izni vermeden şehrinizi kendiniz seçebilirsiniz"
+    ]
+   },
+   {
+    "head": "İZİNLER",
+    "items": [
+     "Konum: bulunduğunuz yerin vakitleri ve kıble yönü için. Yalnızca uygulama açıkken kullanılır.",
+     "Bildirim ve alarm: ezan vaktinin tam zamanında haber verilmesi için."
+    ]
+   }
+  ],
+  "copy": {
+   "home": [
+    "Namaz vakitleri\nbir bakışta",
+    "Sıradaki vakte geri sayım ve günün vakitleri",
+    "Sıradaki vakte geri sayım"
+   ],
+   "glance": [
+    "Sıradaki vakit\nhep önünüzde",
+    "Ana ekran widget'ı ve bildirim paneli"
+   ],
+   "alerts": [
+    "Her vakte\nayrı bildirim",
+    "Ezan, ney, kanun ya da kendi sesiniz"
+   ],
+   "ram": [
+    "Ramazan'da\niftar sayacı",
+    "İmsakiye, sahur hatırlatması ve oruç takibi",
+    "İmsakiye ve oruç takibi"
+   ],
+   "quran": [
+    "Kur'an-ı Kerim,\nmeal ve tefsir",
+    "Kaldığınız yerden okuyun, sure sure dinleyin",
+    "Okuyun ya da sure sure dinleyin"
+   ],
+   "qibla": [
+    "Kıbleyi\nkolayca bulun",
+    "Pusula, kıble açısı ve kıble saati",
+    "Pusula ve kıble saati"
+   ],
+   "stats": [
+    "Namaz takibi\nve istatistik",
+    "Seriler, aylık takvim, vakit vakit oran",
+    "Seriler ve kaza sayacı"
+   ],
+   "qada": [
+    "Kaza namazı\nve oruç sayacı",
+    "Kalanı görün, kıldıkça azaltın"
+   ],
+   "dhikr": [
+    "Zikirmatik\nve tesbihat",
+    "33, 99 ya da sınırsız; namaz sonrası tesbihat",
+    "Ekrana dokunarak sayın"
+   ],
+   "line": [
+    "Namaz vakitleri · Kıble · Kur'an",
+    "Reklam yok · Hesap gerekmez"
+   ]
+  },
+  "youtube": "VlO8xfblueI"
+ },
+ "en": {
+  "title": "Ezangâh: Prayer Times & Azan",
+  "short": "Muslim prayer times, Azan alerts, Qibla compass, Quran & salah tracker. No ads.",
+  "intro": [
+   "Ezangâh is an ad-free Muslim prayer times app with no account to create. It shows the five daily prayer times (salah / namaz) for where you are, alerts you with the Azan (Adhan, Athan) when each prayer time begins, and finds the Qibla direction.",
+   "Prayer times follow the official method of your country: Diyanet in Turkey, Umm al-Qura in Saudi Arabia, Kemenag in Indonesia, JAKIM in Malaysia, Karachi in Pakistan, India and Bangladesh, ISNA in North America, and more. Hanafi Asr is chosen automatically where mosques use it."
+  ],
+  "sections": [
+   {
+    "head": "PRAYER TIMES AND AZAN ALERTS",
+    "items": [
+     "Countdown to the next prayer: Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha",
+     "For each prayer: Azan sound, silent alert or off",
+     "Reminder before the prayer time (45 minutes by default) and an iqamah reminder",
+     "Full Azan, short Azan, ney, kanun and harp sounds, or your own sound from the phone",
+     "Adjust each prayer time by minutes to match your mosque",
+     "Choose from 20+ calculation methods; times work offline once downloaded"
+    ]
+   },
+   {
+    "head": "WIDGET AND NOTIFICATION PANEL",
+    "items": [
+     "Large and small prayer times widgets for the home screen",
+     "Countdown and all six times in the notification panel"
+    ]
+   },
+   {
+    "head": "QURAN",
+    "items": [
+     "Mushaf pages, surah and juz list, search by name",
+     "Translations and tafsir in many languages, word-by-word meanings",
+     "Listen to surahs, also in the background and on the lock screen",
+     "Download pages to read the Quran offline",
+     "Khatam planner: pick a period and see your daily pages",
+     "Verse notes; Surah al-Kahf reminder on Friday"
+    ]
+   },
+   {
+    "head": "QIBLA FINDER",
+    "items": [
+     "Qibla compass that tells you how far to turn and vibrates when you face the Kaaba",
+     "Qibla angle, distance to Makkah and the Qibla sun time"
+    ]
+   },
+   {
+    "head": "RAMADAN",
+    "items": [
+     "Ramadan timetable (imsakiyah), countdown to iftar and suhoor",
+     "Suhoor reminder, iftar dua and fasting tracker",
+     "Islamic holidays and the Hijri calendar (Umm al-Qura or Diyanet)"
+    ]
+   },
+   {
+    "head": "SALAH TRACKER, QADA AND TASBIH",
+    "items": [
+     "Mark the prayers you pray, keep your streak, see monthly statistics",
+     "Qada counter for missed prayers and fasts",
+     "Tasbih counter (dhikr): 33, 99 or unlimited, with tasbih after salah",
+     "Verse of the day and the 99 Names of Allah (Asma ul Husna)",
+     "Zakat calculator and Hijri date converter"
+    ]
+   },
+   {
+    "head": "PRIVACY",
+    "items": [
+     "No ads, no trackers, no account",
+     "Your prayer log stays on your phone and is never sent to us",
+     "Prayer time and weather services only get an approximate location; you can also pick your city without location permission"
+    ]
+   },
+   {
+    "head": "PERMISSIONS",
+    "items": [
+     "Location: for local prayer times and the Qibla direction, only while the app is open.",
+     "Notifications and alarms: so the Azan alert arrives exactly on time."
+    ]
+   }
+  ],
+  "copy": {
+   "home": [
+    "Prayer times\nat a glance",
+    "Countdown to the next prayer, every day",
+    "Countdown to the next prayer"
+   ],
+   "glance": [
+    "The next prayer,\nalways in sight",
+    "Home screen widget and notification panel"
+   ],
+   "alerts": [
+    "An alert for\neach prayer",
+    "Adhan, ney, qanun or your own sound"
+   ],
+   "ram": [
+    "Iftar countdown\nfor Ramadan",
+    "Suhoor reminder, timetable and fasting log",
+    "Timetable and fasting log"
+   ],
+   "quran": [
+    "Quran with\ntranslation",
+    "Continue where you left off, or listen",
+    "Read, or listen surah by surah"
+   ],
+   "qibla": [
+    "Find the Qibla\nwith ease",
+    "Compass, Qibla angle and distance to Mecca",
+    "Compass and distance to Mecca"
+   ],
+   "stats": [
+    "Prayer tracker\nand streaks",
+    "Monthly calendar and statistics per prayer",
+    "With a missed prayers counter"
+   ],
+   "qada": [
+    "Missed prayers\n(qada) counter",
+    "See what is left and count it down"
+   ],
+   "dhikr": [
+    "Dhikr and\ntasbih counter",
+    "33, 99 or unlimited; post-prayer tasbih",
+    "Tap the screen to count"
+   ],
+   "line": [
+    "Prayer times · Qibla · Quran",
+    "No ads · No account needed"
+   ]
+  },
+  "youtube": "Vc1Yhz32hDk"
+ },
+ "ar": {
+  "title": "Ezangâh: مواقيت الصلاة والأذان",
+  "short": "مواقيت الصلاة وتنبيه الأذان واتجاه القبلة والقرآن الكريم والأذكار. بدون إعلانات",
+  "intro": [
+   "Ezangâh تطبيق لمواقيت الصلاة بلا إعلانات ولا يحتاج إلى حساب. يعرض أوقات الصلوات الخمس في مكانك، وينبّهك بصوت الأذان عند دخول وقت كل صلاة، ويحدد اتجاه القبلة بدقة.",
+   "تُحسب مواقيت الصلاة بالطريقة الرسمية لبلدك: أم القرى في السعودية، والهيئة المصرية العامة للمساحة، ووزارة الأوقاف في الأردن، والكويت وقطر ودبي والمغرب والجزائر وتونس، وغيرها."
+  ],
+  "sections": [
+   {
+    "head": "مواقيت الصلاة وتنبيه الأذان",
+    "items": [
+     "عدّ تنازلي للصلاة القادمة: الفجر والشروق والظهر والعصر والمغرب والعشاء",
+     "لكل صلاة: تنبيه بصوت الأذان أو تنبيه صامت أو إيقاف",
+     "تذكير قبل الصلاة (45 دقيقة افتراضيًا) وتذكير بالإقامة",
+     "أذان كامل وأذان قصير وأصوات الناي والقانون، أو صوت من هاتفك",
+     "ضبط كل وقت بالدقائق ليطابق مسجدك",
+     "أكثر من 20 طريقة حساب، وتعمل المواقيت دون إنترنت بعد تنزيلها"
+    ]
+   },
+   {
+    "head": "الأداة ولوحة الإشعارات",
+    "items": [
+     "أداة كبيرة وصغيرة لمواقيت الصلاة على الشاشة الرئيسية",
+     "عدّ تنازلي والمواقيت الستة في لوحة الإشعارات"
+    ]
+   },
+   {
+    "head": "القرآن الكريم",
+    "items": [
+     "صفحات المصحف وفهرس السور والأجزاء والبحث بالاسم",
+     "تفاسير عربية وترجمات بلغات كثيرة، ومعاني الكلمات والإعراب والصرف",
+     "الاستماع إلى السور في الخلفية وعلى شاشة القفل",
+     "تنزيل الصفحات لقراءة القرآن دون إنترنت",
+     "خطة ختم القرآن: اختر المدة واعرف وِردك اليومي",
+     "ملاحظات على الآيات، وتذكير بسورة الكهف يوم الجمعة"
+    ]
+   },
+   {
+    "head": "اتجاه القبلة",
+    "items": [
+     "بوصلة القبلة تخبرك بمقدار الالتفات وتهتز عند استقبال الكعبة",
+     "زاوية القبلة والمسافة إلى مكة ووقت تعامد الشمس على القبلة"
+    ]
+   },
+   {
+    "head": "رمضان",
+    "items": [
+     "إمساكية رمضان وعدّ تنازلي للإفطار والسحور",
+     "تذكير بالسحور ودعاء الإفطار ومتابعة الصيام",
+     "المناسبات الإسلامية والتقويم الهجري (أم القرى)"
+    ]
+   },
+   {
+    "head": "متابعة الصلاة والقضاء والأذكار",
+    "items": [
+     "سجّل صلواتك وحافظ على سلسلتك وشاهد إحصاءات الشهر",
+     "عدّاد قضاء الصلوات والصيام",
+     "مسبحة إلكترونية: 33 أو 99 أو بلا حد، وأذكار بعد الصلاة",
+     "آية اليوم وأسماء الله الحسنى",
+     "حاسبة الزكاة ومحوّل التاريخ الهجري"
+    ]
+   },
+   {
+    "head": "الخصوصية",
+    "items": [
+     "لا إعلانات ولا متتبعات ولا حساب",
+     "سجل صلواتك يبقى في هاتفك ولا يُرسل إلينا",
+     "خدمات المواقيت والطقس تتلقى موقعًا تقريبيًا فقط، ويمكنك اختيار مدينتك دون إذن الموقع"
+    ]
+   }
+  ],
+  "copy": {
+   "home": [
+    "مواقيت الصلاة\nفي لمحة",
+    "عدّ تنازلي حتى الصلاة التالية كل يوم",
+    "عدّ تنازلي حتى الصلاة التالية"
+   ],
+   "glance": [
+    "الصلاة التالية\nأمام عينيك دائمًا",
+    "أداة الشاشة الرئيسية ولوحة الإشعارات"
+   ],
+   "alerts": [
+    "تنبيه\nلكل صلاة",
+    "أذان أو ناي أو قانون أو صوتك الخاص"
+   ],
+   "ram": [
+    "عدّ تنازلي للإفطار\nفي رمضان",
+    "تذكير بالسحور وإمساكية وسجل للصيام",
+    "إمساكية وسجل للصيام"
+   ],
+   "quran": [
+    "القرآن الكريم\nقراءةً واستماعًا",
+    "تابع من حيث توقفت أو استمع",
+    "اقرأ أو استمع سورةً سورة"
+   ],
+   "qibla": [
+    "اعثر على القبلة\nبسهولة",
+    "بوصلة وزاوية القبلة والمسافة إلى مكة",
+    "بوصلة والمسافة إلى مكة"
+   ],
+   "stats": [
+    "متابعة الصلوات\nوالإحصاءات",
+    "تقويم شهري وإحصاءات لكل صلاة",
+    "مع عدّاد لقضاء الصلوات"
+   ],
+   "qada": [
+    "عدّاد\nقضاء الصلوات",
+    "اعرف ما تبقى وأنقصه كلما قضيت"
+   ],
+   "dhikr": [
+    "عدّاد الذكر\nوالتسبيح",
+    "33 أو 99 أو بلا حد؛ تسبيح بعد الصلاة",
+    "المس الشاشة لتعدّ"
+   ],
+   "line": [
+    "مواقيت الصلاة · القبلة · القرآن",
+    "بلا إعلانات · بلا حساب"
+   ]
+  },
+  "youtube": "Thtcl1kyHbg"
+ },
+ "bn": {
+  "title": "Ezangâh: নামাজের সময়, আজান",
+  "short": "নামাজের সময়, আজানের নোটিফিকেশন, কিবলা কম্পাস, কুরআন ও তাসবিহ। বিজ্ঞাপনমুক্ত।",
+  "intro": [
+   "Ezangâh একটি বিজ্ঞাপনমুক্ত নামাজের সময়সূচি অ্যাপ, কোনো অ্যাকাউন্ট লাগে না। এটি আপনার অবস্থানে পাঁচ ওয়াক্ত নামাজের সময় দেখায়, প্রতিটি নামাজের সময় শুরু হলে আজানের শব্দে জানায় এবং কিবলার দিক বলে দেয়।",
+   "বাংলাদেশ, ভারত ও পাকিস্তানে নামাজের সময় করাচি ইসলামিক সায়েন্সেস বিশ্ববিদ্যালয়ের পদ্ধতিতে হিসাব হয় এবং আসরের সময় হানাফী মাযহাব অনুযায়ী নিজেই বেছে নেওয়া হয়। অন্যান্য দেশে সেখানকার সরকারি পদ্ধতি ব্যবহৃত হয়।"
+  ],
+  "sections": [
+   {
+    "head": "নামাজের সময় ও আজানের নোটিফিকেশন",
+    "items": [
+     "পরবর্তী নামাজ পর্যন্ত কাউন্টডাউন: ফজর, সূর্যোদয়, যোহর, আসর, মাগরিব, ইশা",
+     "প্রতিটি ওয়াক্তের জন্য: আজানের শব্দ, নীরব নোটিফিকেশন বা বন্ধ",
+     "নামাজের আগে রিমাইন্ডার (ডিফল্ট ৪৫ মিনিট) এবং ইকামতের রিমাইন্ডার",
+     "পূর্ণ আজান, ছোট আজান, নেই বাঁশি, কানুন ও হার্পের শব্দ, অথবা ফোনের নিজের শব্দ",
+     "আপনার মসজিদ অনুযায়ী প্রতিটি সময় মিনিট ধরে ঠিক করুন",
+     "২০টির বেশি হিসাব পদ্ধতি; একবার ডাউনলোডের পর ইন্টারনেট ছাড়াও সময় দেখা যায়"
+    ]
+   },
+   {
+    "head": "উইজেট ও নোটিফিকেশন প্যানেল",
+    "items": [
+     "হোম স্ক্রিনের জন্য নামাজের সময়ের বড় ও ছোট উইজেট",
+     "নোটিফিকেশন প্যানেলে কাউন্টডাউন ও ছয় ওয়াক্ত"
+    ]
+   },
+   {
+    "head": "আল কুরআন",
+    "items": [
+     "মুসহাফের পৃষ্ঠা, সূরা ও পারার তালিকা, নামে খোঁজা",
+     "বাংলা অনুবাদ ও তাফসীর, শব্দে শব্দে অর্থ",
+     "সূরা তিলাওয়াত শুনুন, ব্যাকগ্রাউন্ডে ও লক স্ক্রিনেও",
+     "ইন্টারনেট ছাড়া কুরআন পড়তে পৃষ্ঠা ডাউনলোড করুন",
+     "খতমের পরিকল্পনা: সময় বেছে নিন, দৈনিক পৃষ্ঠা দেখুন",
+     "আয়াতে নোট; জুমার দিনে সূরা কাহফের কথা মনে করানো"
+    ]
+   },
+   {
+    "head": "কিবলা কম্পাস",
+    "items": [
+     "কতটা ঘুরতে হবে বলে দেয় এবং কাবার দিকে মুখ করলে কম্পন দেয়",
+     "কিবলার কোণ, মক্কার দূরত্ব ও কিবলার সময়"
+    ]
+   },
+   {
+    "head": "রমজান",
+    "items": [
+     "সেহরি ও ইফতারের সময়সূচি, ইফতার ও সাহরির কাউন্টডাউন",
+     "সাহরির রিমাইন্ডার, ইফতারের দোয়া ও রোজার হিসাব",
+     "ইসলামি দিবস ও হিজরি ক্যালেন্ডার"
+    ]
+   },
+   {
+    "head": "নামাজের হিসাব, কাজা ও তাসবিহ",
+    "items": [
+     "আদায় করা নামাজে টিক দিন, ধারাবাহিকতা রাখুন, মাসিক পরিসংখ্যান দেখুন",
+     "কাজা নামাজ ও রোজার গণনা",
+     "ডিজিটাল তাসবিহ: ৩৩, ৯৯ বা সীমাহীন, নামাজের পরের যিকির",
+     "আজকের আয়াত ও আল্লাহর ৯৯ নাম (আসমাউল হুসনা)",
+     "যাকাত ক্যালকুলেটর ও হিজরি তারিখ রূপান্তর"
+    ]
+   },
+   {
+    "head": "গোপনীয়তা",
+    "items": [
+     "বিজ্ঞাপন, ট্র্যাকার বা অ্যাকাউন্ট নেই",
+     "আপনার নামাজের হিসাব ফোনেই থাকে, আমাদের কাছে পাঠানো হয় না",
+     "সময় ও আবহাওয়া সেবা শুধু আনুমানিক অবস্থান পায়; অবস্থানের অনুমতি ছাড়াই নিজের শহর বেছে নিতে পারেন"
+    ]
+   }
+  ],
+  "copy": {
+   "home": [
+    "নামাজের সময়\nএক নজরে",
+    "প্রতিদিন পরবর্তী নামাজের কাউন্টডাউন",
+    "পরবর্তী নামাজের কাউন্টডাউন"
+   ],
+   "glance": [
+    "পরবর্তী নামাজ\nসবসময় চোখের সামনে",
+    "হোম স্ক্রিন উইজেট ও নোটিফিকেশন প্যানেল"
+   ],
+   "alerts": [
+    "প্রতিটি নামাজের\nআলাদা নোটিফিকেশন",
+    "আজান, বাঁশি, কানুন বা আপনার নিজের সুর"
+   ],
+   "ram": [
+    "রমজানে\nইফতারের কাউন্টডাউন",
+    "সাহরির রিমাইন্ডার, সময়সূচি ও রোজার হিসাব",
+    "সময়সূচি ও রোজার হিসাব"
+   ],
+   "quran": [
+    "অনুবাদসহ\nকুরআন মাজিদ",
+    "যেখানে থেমেছিলেন সেখান থেকে পড়ুন, বা শুনুন",
+    "পড়ুন বা সূরা ধরে ধরে শুনুন"
+   ],
+   "qibla": [
+    "সহজেই\nকিবলা খুঁজুন",
+    "কম্পাস, কিবলার কোণ ও মক্কার দূরত্ব",
+    "কম্পাস ও মক্কার দূরত্ব"
+   ],
+   "stats": [
+    "নামাজের হিসাব\nও পরিসংখ্যান",
+    "মাসিক ক্যালেন্ডার ও প্রতি ওয়াক্তের পরিসংখ্যান",
+    "কাজা নামাজের কাউন্টারসহ"
+   ],
+   "qada": [
+    "কাজা নামাজের\nকাউন্টার",
+    "কত বাকি দেখুন, আদায় করলে কমান"
+   ],
+   "dhikr": [
+    "জিকির ও\nতাসবিহ কাউন্টার",
+    "33, 99 বা সীমাহীন; নামাজের পরের তাসবিহ",
+    "গুনতে স্ক্রিনে ট্যাপ করুন"
+   ],
+   "line": [
+    "নামাজের সময় · কিবলা · কুরআন",
+    "বিজ্ঞাপন নেই · অ্যাকাউন্ট লাগে না"
+   ]
+  },
+  "youtube": "ThKN2Ffr_UM"
+ },
+ "de": {
+  "title": "Ezangâh: Gebetszeiten & Adhan",
+  "short": "Gebetszeiten, Adhan-Benachrichtigung, Qibla-Kompass, Koran und Dhikr. Werbefrei.",
+  "intro": [
+   "Ezangâh ist eine werbefreie App für islamische Gebetszeiten, ganz ohne Konto. Sie zeigt die fünf täglichen Gebetszeiten (Namaz) an Ihrem Ort, benachrichtigt Sie mit dem Adhan (Ezan), wenn eine Gebetszeit beginnt, und zeigt die Qibla-Richtung.",
+   "In Deutschland, Österreich, der Schweiz und den Niederlanden werden die Gebetszeiten nach der Diyanet-Methode berechnet; auf Wunsch nutzen Sie den offiziellen Gebetsplan, den Diyanet für Ihre Stadt veröffentlicht. In anderen Ländern gilt die offizielle Methode des Landes."
+  ],
+  "sections": [
+   {
+    "head": "GEBETSZEITEN UND ADHAN",
+    "items": [
+     "Countdown bis zum nächsten Gebet: Fadschr, Sonnenaufgang, Dhuhr, Asr, Maghrib, Ischa",
+     "Für jedes Gebet: Adhan, stille Benachrichtigung oder aus",
+     "Erinnerung vor der Gebetszeit (standardmäßig 45 Minuten) und Iqama-Erinnerung",
+     "Vollständiger Adhan, kurzer Adhan, Ney, Kanun und Harfe oder ein eigener Ton vom Telefon",
+     "Jede Zeit minutengenau an Ihre Moschee anpassen",
+     "Über 20 Berechnungsmethoden; die Zeiten funktionieren nach dem Laden auch offline"
+    ]
+   },
+   {
+    "head": "WIDGET UND BENACHRICHTIGUNGSBEREICH",
+    "items": [
+     "Großes und kleines Gebetszeiten-Widget für den Startbildschirm",
+     "Countdown und alle sechs Zeiten im Benachrichtigungsbereich"
+    ]
+   },
+   {
+    "head": "KORAN",
+    "items": [
+     "Mushaf-Seiten, Suren- und Dschuz-Liste, Suche nach Namen",
+     "Übersetzungen und Tafsir in vielen Sprachen, Wortbedeutungen",
+     "Vers des Tages in der Übersetzung von Bubenheim & Elyas",
+     "Suren anhören, auch im Hintergrund und auf dem Sperrbildschirm",
+     "Seiten herunterladen, um den Koran offline zu lesen",
+     "Chatm-Plan: Zeitraum wählen und den täglichen Seitenanteil sehen",
+     "Versnotizen; Sure al-Kahf am Freitag"
+    ]
+   },
+   {
+    "head": "QIBLA-KOMPASS",
+    "items": [
+     "Zeigt, wie weit Sie sich drehen müssen, und vibriert, wenn Sie zur Kaaba blicken",
+     "Qibla-Winkel, Entfernung nach Mekka und Qibla-Zeit nach dem Sonnenstand"
+    ]
+   },
+   {
+    "head": "RAMADAN",
+    "items": [
+     "Ramadan-Kalender (Imsakiye), Countdown bis Iftar und Sahur",
+     "Sahur-Erinnerung, Bittgebet zum Fastenbrechen und Fastenprotokoll",
+     "Islamische Feiertage und Hidschri-Kalender"
+    ]
+   },
+   {
+    "head": "GEBETSPROTOKOLL, NACHHOLGEBETE UND DHIKR",
+    "items": [
+     "Verrichtete Gebete abhaken, Serie halten, Monatsstatistik ansehen",
+     "Zähler für Nachholgebete und Fastentage (Kaza)",
+     "Digitaler Tasbih (Zikirmatik): 33, 99 oder unbegrenzt, Dhikr nach dem Gebet",
+     "Die 99 schönsten Namen Allahs",
+     "Zakat-Rechner und Hidschri-Datumsrechner"
+    ]
+   },
+   {
+    "head": "DATENSCHUTZ",
+    "items": [
+     "Keine Werbung, keine Tracker, kein Konto",
+     "Ihr Gebetsprotokoll bleibt auf Ihrem Telefon und wird nicht an uns gesendet",
+     "Gebetszeit- und Wetterdienste erhalten nur einen ungefähren Standort; Sie können Ihre Stadt auch ohne Standortzugriff wählen"
+    ]
+   }
+  ],
+  "copy": {
+   "home": [
+    "Gebetszeiten\nauf einen Blick",
+    "Countdown zum nächsten Gebet, jeden Tag",
+    "Countdown zum nächsten Gebet"
+   ],
+   "glance": [
+    "Das nächste Gebet\nimmer im Blick",
+    "Widget und Benachrichtigungsleiste"
+   ],
+   "alerts": [
+    "Eine Erinnerung\nfür jedes Gebet",
+    "Adhan, Ney, Kanun oder Ihr eigener Ton"
+   ],
+   "ram": [
+    "Iftar-Countdown\nim Ramadan",
+    "Sahur-Erinnerung, Kalender und Fastenprotokoll",
+    "Kalender und Fastenprotokoll"
+   ],
+   "quran": [
+    "Der Koran mit\nÜbersetzung",
+    "Weiterlesen, wo Sie aufgehört haben, oder hören",
+    "Lesen oder Sure für Sure hören"
+   ],
+   "qibla": [
+    "Die Qibla\nleicht finden",
+    "Kompass, Qibla-Winkel und Entfernung nach Mekka",
+    "Kompass und Entfernung nach Mekka"
+   ],
+   "stats": [
+    "Gebetstracker\nund Serien",
+    "Monatskalender und Statistik je Gebet",
+    "Mit Zähler für versäumte Gebete"
+   ],
+   "qada": [
+    "Versäumte Gebete\n(Qada) zählen",
+    "Sehen, was offen ist, und herunterzählen"
+   ],
+   "dhikr": [
+    "Dhikr- und\nTasbih-Zähler",
+    "33, 99 oder unbegrenzt; Tasbih nach dem Gebet",
+    "Zum Zählen auf den Bildschirm tippen"
+   ],
+   "line": [
+    "Gebetszeiten · Qibla · Koran",
+    "Keine Werbung · Kein Konto nötig"
+   ]
+  },
+  "youtube": "M8wPAPzr71s"
+ },
+ "fr": {
+  "title": "Ezangâh: Horaires de prière",
+  "short": "Horaires de prière, adhan, direction de la Qibla, Coran et dhikr. Sans pub.",
+  "intro": [
+   "Ezangâh est une application d'horaires de prière sans publicité et sans compte. Elle affiche les heures des cinq prières là où vous êtes, vous avertit avec l'adhan (appel à la prière) à l'entrée de chaque prière et indique la direction de la Qibla.",
+   "En France, les horaires de prière suivent la méthode de l'UOIF (12°) ; ailleurs, la méthode officielle du pays : Maroc, Algérie, Tunisie, Ligue islamique mondiale et d'autres."
+  ],
+  "sections": [
+   {
+    "head": "HORAIRES DE PRIÈRE ET ADHAN",
+    "items": [
+     "Compte à rebours jusqu'à la prochaine prière : Fajr, Lever du soleil, Dhuhr, Asr, Maghrib, Isha",
+     "Pour chaque prière : adhan, notification silencieuse ou désactivée",
+     "Rappel avant la prière (45 minutes par défaut) et rappel de l'iqama",
+     "Adhan complet, adhan court, ney, qanûn et harpe, ou un son de votre téléphone",
+     "Ajustez chaque heure à la minute près selon votre mosquée",
+     "Plus de 20 méthodes de calcul ; les horaires restent disponibles hors ligne"
+    ]
+   },
+   {
+    "head": "WIDGET ET PANNEAU DE NOTIFICATIONS",
+    "items": [
+     "Grand et petit widget des horaires de prière pour l'écran d'accueil",
+     "Compte à rebours et les six horaires dans le panneau de notifications"
+    ]
+   },
+   {
+    "head": "CORAN",
+    "items": [
+     "Pages du Mushaf, liste des sourates et des juz, recherche par nom",
+     "Traductions françaises et tafsir, sens mot à mot",
+     "Écoute des sourates, aussi en arrière-plan et sur l'écran de verrouillage",
+     "Téléchargement des pages pour lire le Coran hors ligne",
+     "Plan de khatm : choisissez la durée, voyez vos pages du jour",
+     "Notes sur les versets ; sourate al-Kahf mise en avant le vendredi"
+    ]
+   },
+   {
+    "head": "DIRECTION DE LA QIBLA",
+    "items": [
+     "Boussole de la Qibla qui indique de combien tourner et vibre face à la Kaaba",
+     "Angle de la Qibla, distance jusqu'à La Mecque et heure de la Qibla solaire"
+    ]
+   },
+   {
+    "head": "RAMADAN",
+    "items": [
+     "Calendrier du Ramadan (imsakiya), compte à rebours de l'iftar et du suhur",
+     "Rappel du suhur, invocation de la rupture du jeûne et suivi du jeûne",
+     "Fêtes islamiques et calendrier hégirien"
+    ]
+   },
+   {
+    "head": "SUIVI DES PRIÈRES, QADA ET DHIKR",
+    "items": [
+     "Cochez les prières accomplies, gardez votre série, consultez vos statistiques du mois",
+     "Compteur de prières et de jeûnes à rattraper (qada)",
+     "Tasbih numérique : 33, 99 ou illimité, dhikr après la prière",
+     "Verset du jour et les 99 noms d'Allah",
+     "Calculateur de zakat et convertisseur de dates hégiriennes"
+    ]
+   },
+   {
+    "head": "CONFIDENTIALITÉ",
+    "items": [
+     "Pas de publicité, pas de traceur, pas de compte",
+     "Votre suivi des prières reste sur votre téléphone et ne nous est jamais envoyé",
+     "Les services d'horaires et de météo ne reçoivent qu'une position approximative ; vous pouvez aussi choisir votre ville sans autorisation de localisation"
+    ]
+   }
+  ],
+  "copy": {
+   "home": [
+    "Heures de prière\nen un coup d'œil",
+    "Compte à rebours jusqu'à la prochaine prière"
+   ],
+   "glance": [
+    "La prochaine prière,\ntoujours en vue",
+    "Widget d'accueil et panneau de notifications"
+   ],
+   "alerts": [
+    "Une alerte pour\nchaque prière",
+    "Adhan, ney, qanun ou votre propre son"
+   ],
+   "ram": [
+    "Compte à rebours\ndu ftour au Ramadan",
+    "Rappel du sahour, calendrier et suivi du jeûne",
+    "Calendrier et suivi du jeûne"
+   ],
+   "quran": [
+    "Le Coran avec\ntraduction",
+    "Reprenez où vous en étiez, ou écoutez",
+    "Lisez ou écoutez sourate par sourate"
+   ],
+   "qibla": [
+    "Trouvez la qibla\nfacilement",
+    "Boussole, angle de la qibla, distance de La Mecque",
+    "Boussole et distance de La Mecque"
+   ],
+   "stats": [
+    "Suivi des prières\net séries",
+    "Calendrier mensuel et statistiques par prière",
+    "Avec un compteur de prières manquées"
+   ],
+   "qada": [
+    "Compteur des prières\nà rattraper",
+    "Voyez ce qu'il reste et décomptez"
+   ],
+   "dhikr": [
+    "Compteur de dhikr\net de tasbih",
+    "33, 99 ou illimité ; tasbih après la prière",
+    "Touchez l'écran pour compter"
+   ],
+   "line": [
+    "Heures de prière · Qibla · Coran",
+    "Sans publicité · Sans compte"
+   ]
+  },
+  "youtube": "-qCnWxEbtGI"
+ },
+ "id": {
+  "title": "Ezangâh: Jadwal Sholat & Adzan",
+  "short": "Jadwal sholat, notifikasi adzan, arah kiblat, Al-Quran dan dzikir. Tanpa iklan.",
+  "intro": [
+   "Ezangâh adalah aplikasi jadwal sholat tanpa iklan dan tanpa akun. Aplikasi ini menampilkan waktu sholat lima waktu di lokasi Anda, memberi notifikasi adzan saat waktu sholat tiba, dan menunjukkan arah kiblat.",
+   "Di Indonesia jadwal sholat dihitung dengan metode Kemenag RI; di negara lain dengan metode resmi negara tersebut, seperti JAKIM di Malaysia dan MUIS di Singapura."
+  ],
+  "sections": [
+   {
+    "head": "JADWAL SHOLAT DAN NOTIFIKASI ADZAN",
+    "items": [
+     "Hitung mundur ke waktu sholat berikutnya: Subuh, Terbit, Dzuhur, Ashar, Maghrib, Isya",
+     "Untuk tiap waktu: suara adzan, notifikasi senyap atau mati",
+     "Pengingat sebelum waktu sholat (bawaan 45 menit) dan pengingat iqamah",
+     "Adzan lengkap, adzan pendek, suara ney, kanun dan harpa, atau suara dari ponsel Anda",
+     "Sesuaikan tiap waktu per menit agar sama dengan masjid Anda",
+     "Lebih dari 20 metode perhitungan; jadwal tetap tampil tanpa internet"
+    ]
+   },
+   {
+    "head": "WIDGET DAN PANEL NOTIFIKASI",
+    "items": [
+     "Widget jadwal sholat besar dan kecil untuk layar utama",
+     "Hitung mundur dan enam waktu di panel notifikasi"
+    ]
+   },
+   {
+    "head": "AL-QURAN",
+    "items": [
+     "Halaman mushaf, daftar surat dan juz, cari berdasarkan nama",
+     "Terjemahan bahasa Indonesia dan tafsir, arti per kata",
+     "Dengarkan murottal surat, juga di latar belakang dan layar kunci",
+     "Unduh halaman untuk membaca Al-Quran tanpa internet",
+     "Rencana khatam: pilih waktunya, lihat target halaman harian",
+     "Catatan ayat; pengingat Surat Al-Kahfi di hari Jumat"
+    ]
+   },
+   {
+    "head": "ARAH KIBLAT",
+    "items": [
+     "Kompas kiblat yang memberi tahu berapa derajat harus berputar dan bergetar saat menghadap Ka'bah",
+     "Sudut kiblat, jarak ke Makkah dan waktu matahari di atas arah kiblat"
+    ]
+   },
+   {
+    "head": "RAMADHAN",
+    "items": [
+     "Jadwal imsakiyah, hitung mundur buka puasa dan sahur",
+     "Pengingat sahur, doa berbuka puasa dan catatan puasa",
+     "Hari besar Islam dan kalender Hijriah"
+    ]
+   },
+   {
+    "head": "CATATAN SHOLAT, QADHA DAN DZIKIR",
+    "items": [
+     "Tandai sholat yang sudah dikerjakan, jaga rangkaian harian, lihat statistik bulanan",
+     "Penghitung qadha sholat dan puasa",
+     "Tasbih digital: 33, 99 atau tanpa batas, dzikir setelah sholat",
+     "Ayat hari ini dan Asmaul Husna",
+     "Kalkulator zakat dan konversi tanggal Hijriah"
+    ]
+   },
+   {
+    "head": "PRIVASI",
+    "items": [
+     "Tanpa iklan, tanpa pelacak, tanpa akun",
+     "Catatan sholat Anda tetap di ponsel dan tidak dikirim kepada kami",
+     "Layanan jadwal sholat dan cuaca hanya menerima lokasi perkiraan; Anda juga bisa memilih kota tanpa izin lokasi"
+    ]
+   }
+  ],
+  "copy": {
+   "home": [
+    "Jadwal salat\nsekilas pandang",
+    "Hitung mundur ke waktu salat berikutnya"
+   ],
+   "glance": [
+    "Salat berikutnya,\nselalu terlihat",
+    "Widget layar utama dan panel notifikasi"
+   ],
+   "alerts": [
+    "Pengingat untuk\nsetiap waktu salat",
+    "Azan, ney, kanun, atau suara Anda sendiri"
+   ],
+   "ram": [
+    "Hitung mundur\nberbuka puasa",
+    "Pengingat sahur, imsakiyah, dan catatan puasa",
+    "Imsakiyah dan catatan puasa"
+   ],
+   "quran": [
+    "Al-Qur'an\ndengan terjemahan",
+    "Lanjutkan bacaan Anda, atau dengarkan",
+    "Baca atau dengarkan per surah"
+   ],
+   "qibla": [
+    "Temukan kiblat\ndengan mudah",
+    "Kompas, sudut kiblat, dan jarak ke Makkah",
+    "Kompas dan jarak ke Makkah"
+   ],
+   "stats": [
+    "Catatan salat\ndan statistik",
+    "Kalender bulanan dan statistik tiap waktu salat",
+    "Dengan penghitung salat qada"
+   ],
+   "qada": [
+    "Penghitung\nsalat qada",
+    "Lihat sisanya, kurangi setiap kali dikerjakan"
+   ],
+   "dhikr": [
+    "Penghitung zikir\ndan tasbih",
+    "33, 99, atau tanpa batas; tasbih setelah salat",
+    "Sentuh layar untuk menghitung"
+   ],
+   "line": [
+    "Jadwal salat · Kiblat · Al-Qur'an",
+    "Tanpa iklan · Tanpa akun"
+   ]
+  },
+  "youtube": "NoEoZjmeUh4"
+ },
+ "ms": {
+  "title": "Ezangâh: Waktu Solat & Azan",
+  "short": "Waktu solat, notifikasi azan, arah kiblat, al-Quran dan zikir. Tanpa iklan.",
+  "intro": [
+   "Ezangâh ialah aplikasi waktu solat tanpa iklan dan tanpa akaun. Ia memaparkan waktu solat lima waktu di lokasi anda, memberitahu anda dengan azan apabila masuk waktu solat dan menunjukkan arah kiblat.",
+   "Di Malaysia dan Brunei waktu solat dikira dengan kaedah JAKIM; di Singapura dengan kaedah MUIS; di negara lain dengan kaedah rasmi negara itu."
+  ],
+  "sections": [
+   {
+    "head": "WAKTU SOLAT DAN NOTIFIKASI AZAN",
+    "items": [
+     "Kiraan detik ke waktu solat seterusnya: Subuh, Syuruk, Zohor, Asar, Maghrib, Isyak",
+     "Bagi setiap waktu: bunyi azan, pemberitahuan senyap atau mati",
+     "Peringatan sebelum waktu solat (asalnya 45 minit) dan peringatan iqamah",
+     "Azan penuh, azan ringkas, bunyi ney, kanun dan harpa, atau bunyi daripada telefon anda",
+     "Laraskan setiap waktu mengikut minit supaya sama dengan masjid anda",
+     "Lebih 20 kaedah pengiraan; waktu tetap dipaparkan tanpa internet"
+    ]
+   },
+   {
+    "head": "WIDGET DAN PANEL PEMBERITAHUAN",
+    "items": [
+     "Widget waktu solat besar dan kecil untuk skrin utama",
+     "Kiraan detik dan enam waktu dalam panel pemberitahuan"
+    ]
+   },
+   {
+    "head": "AL-QURAN",
+    "items": [
+     "Halaman mushaf, senarai surah dan juzuk, carian mengikut nama",
+     "Terjemahan dan tafsir dalam banyak bahasa, makna perkataan demi perkataan",
+     "Dengar bacaan surah, juga di latar belakang dan skrin kunci",
+     "Muat turun halaman untuk membaca al-Quran tanpa internet",
+     "Pelan khatam: pilih tempoh, lihat bahagian halaman harian anda",
+     "Nota ayat; Surah al-Kahfi ditonjolkan pada hari Jumaat"
+    ]
+   },
+   {
+    "head": "ARAH KIBLAT",
+    "items": [
+     "Kompas kiblat yang memberitahu berapa banyak perlu berpusing dan bergetar apabila menghadap Kaabah",
+     "Sudut kiblat, jarak ke Makkah dan waktu kiblat"
+    ]
+   },
+   {
+    "head": "RAMADAN",
+    "items": [
+     "Jadual imsak dan berbuka, kiraan detik ke berbuka dan sahur",
+     "Peringatan sahur, doa berbuka puasa dan rekod puasa",
+     "Hari kebesaran Islam dan kalendar Hijrah"
+    ]
+   },
+   {
+    "head": "REKOD SOLAT, QADA DAN ZIKIR",
+    "items": [
+     "Tanda solat yang telah ditunaikan, kekalkan rekod berturut-turut, lihat statistik bulanan",
+     "Pengira qada solat dan puasa",
+     "Tasbih digital: 33, 99 atau tanpa had, zikir selepas solat",
+     "Ayat hari ini dan Asmaul Husna",
+     "Kalkulator zakat dan penukar tarikh Hijrah"
+    ]
+   },
+   {
+    "head": "PRIVASI",
+    "items": [
+     "Tanpa iklan, tanpa penjejak, tanpa akaun",
+     "Rekod solat anda kekal dalam telefon dan tidak dihantar kepada kami",
+     "Perkhidmatan waktu solat dan cuaca hanya menerima lokasi anggaran; anda juga boleh memilih bandar tanpa kebenaran lokasi"
+    ]
+   }
+  ],
+  "copy": {
+   "home": [
+    "Waktu solat\nsekali pandang",
+    "Kira detik ke waktu solat seterusnya"
+   ],
+   "glance": [
+    "Solat seterusnya,\nsentiasa kelihatan",
+    "Widget skrin utama dan panel pemberitahuan"
+   ],
+   "alerts": [
+    "Peringatan untuk\nsetiap waktu solat",
+    "Azan, ney, qanun atau bunyi anda sendiri"
+   ],
+   "ram": [
+    "Kira detik\nberbuka puasa",
+    "Peringatan sahur, jadual imsak dan rekod puasa",
+    "Jadual imsak dan rekod puasa"
+   ],
+   "quran": [
+    "Al-Quran\ndengan terjemahan",
+    "Sambung bacaan anda, atau dengar",
+    "Baca atau dengar surah demi surah"
+   ],
+   "qibla": [
+    "Cari arah kiblat\ndengan mudah",
+    "Kompas, sudut kiblat dan jarak ke Mekah",
+    "Kompas dan jarak ke Mekah"
+   ],
+   "stats": [
+    "Penjejak solat\ndan statistik",
+    "Kalendar bulanan dan statistik setiap waktu",
+    "Dengan pengira solat qada"
+   ],
+   "qada": [
+    "Pengira\nsolat qada",
+    "Lihat bakinya dan kurangkan apabila diganti"
+   ],
+   "dhikr": [
+    "Pengira zikir\ndan tasbih",
+    "33, 99 atau tanpa had; tasbih selepas solat",
+    "Sentuh skrin untuk mengira"
+   ],
+   "line": [
+    "Waktu solat · Kiblat · Al-Quran",
+    "Tiada iklan · Tiada akaun"
+   ]
+  },
+  "youtube": "Dp9fhvui9BM"
+ },
+ "ru": {
+  "title": "Ezangâh: Время намаза и азан",
+  "short": "Время намаза и азан, компас киблы, Коран, тасбих и учёт намазов. Без рекламы.",
+  "intro": [
+   "Ezangâh — приложение с расписанием намазов без рекламы и без учётной записи. Оно показывает время пяти ежедневных намазов там, где вы находитесь, оповещает азаном при наступлении времени каждого намаза и показывает направление киблы.",
+   "В России время намаза рассчитывается методом Духовного управления мусульман России, в Средней Азии время Аср выбирается по ханафитскому мазхабу автоматически. В других странах используется официальный метод страны."
+  ],
+  "sections": [
+   {
+    "head": "ВРЕМЯ НАМАЗА И АЗАН",
+    "items": [
+     "Обратный отсчёт до следующего намаза: Фаджр, Восход, Зухр, Аср, Магриб, Иша",
+     "Для каждого намаза: азан, беззвучное уведомление или выключено",
+     "Напоминание перед намазом (по умолчанию за 45 минут) и напоминание об икаме",
+     "Полный азан, короткий азан, звуки нея, кануна и арфы или свой звук из телефона",
+     "Сдвиг каждого времени на минуты под расписание вашей мечети",
+     "Более 20 методов расчёта; время доступно без интернета после загрузки"
+    ]
+   },
+   {
+    "head": "ВИДЖЕТ И ПАНЕЛЬ УВЕДОМЛЕНИЙ",
+    "items": [
+     "Большой и маленький виджет времени намаза на главный экран",
+     "Обратный отсчёт и все шесть времён в панели уведомлений"
+    ]
+   },
+   {
+    "head": "КОРАН",
+    "items": [
+     "Страницы мусхафа, список сур и джузов, поиск по названию",
+     "Переводы и тафсиры на многих языках, значения слов",
+     "Аят дня в переводе Эльмира Кулиева",
+     "Прослушивание сур, в том числе в фоне и на экране блокировки",
+     "Загрузка страниц для чтения Корана без интернета",
+     "План хатма: выберите срок и смотрите дневную норму страниц",
+     "Заметки к аятам; сура «аль-Кахф» по пятницам"
+    ]
+   },
+   {
+    "head": "КИБЛА",
+    "items": [
+     "Компас киблы подсказывает, на сколько повернуться, и вибрирует, когда вы обращены к Каабе",
+     "Угол киблы, расстояние до Мекки и время киблы по солнцу"
+    ]
+   },
+   {
+    "head": "РАМАДАН",
+    "items": [
+     "Расписание Рамадана, отсчёт до ифтара и сухура",
+     "Напоминание о сухуре, дуа при разговении и учёт поста",
+     "Исламские праздники и календарь хиджры"
+    ]
+   },
+   {
+    "head": "УЧЁТ НАМАЗОВ, КАЗА И ЗИКР",
+    "items": [
+     "Отмечайте совершённые намазы, держите серию, смотрите статистику за месяц",
+     "Счётчик пропущенных намазов и постов (каза)",
+     "Электронные чётки (тасбих): 33, 99 или без ограничения, зикр после намаза",
+     "99 имён Аллаха",
+     "Калькулятор закята и конвертер дат хиджры"
+    ]
+   },
+   {
+    "head": "КОНФИДЕНЦИАЛЬНОСТЬ",
+    "items": [
+     "Без рекламы, трекеров и учётной записи",
+     "Учёт намазов хранится в вашем телефоне и не отправляется нам",
+     "Сервисы времени намаза и погоды получают только приблизительное местоположение; город можно выбрать и без доступа к геолокации"
+    ]
+   }
+  ],
+  "copy": {
+   "home": [
+    "Время намаза\nс первого взгляда",
+    "Обратный отсчёт до следующего намаза"
+   ],
+   "glance": [
+    "Следующий намаз\nвсегда перед глазами",
+    "Виджет на главном экране и панель уведомлений"
+   ],
+   "alerts": [
+    "Уведомление\nдля каждого намаза",
+    "Азан, ней, канун или ваш собственный звук"
+   ],
+   "ram": [
+    "Отсчёт до ифтара\nв Рамадан",
+    "Напоминание о сухуре, календарь и учёт постов",
+    "Календарь и учёт постов"
+   ],
+   "quran": [
+    "Коран\nс переводом",
+    "Продолжайте с того же места или слушайте",
+    "Читайте или слушайте суру за сурой"
+   ],
+   "qibla": [
+    "Легко найти\nкиблу",
+    "Компас, угол киблы и расстояние до Мекки",
+    "Компас и расстояние до Мекки"
+   ],
+   "stats": [
+    "Учёт намазов\nи серии",
+    "Календарь месяца и статистика по намазам",
+    "И счётчик пропущенных намазов"
+   ],
+   "qada": [
+    "Счётчик\nпропущенных намазов",
+    "Сколько осталось — и отмечайте восполненные"
+   ],
+   "dhikr": [
+    "Счётчик зикра\nи тасбиха",
+    "33, 99 или без ограничений; тасбих после намаза",
+    "Касайтесь экрана, чтобы считать"
+   ],
+   "line": [
+    "Время намаза · Кибла · Коран",
+    "Без рекламы · Без аккаунта"
+   ]
+  },
+  "youtube": "N4iK1ZrGvZA"
+ },
+ "ur": {
+  "title": "Ezangâh: نماز کے اوقات، اذان",
+  "short": "نماز کے اوقات، اذان کی اطلاع، قبلہ رخ، قرآن مجید اور تسبیح۔ اشتہارات کے بغیر",
+  "intro": [
+   "Ezangâh نماز کے اوقات کی ایک ایپ ہے جس میں کوئی اشتہار نہیں اور اکاؤنٹ بنانے کی ضرورت نہیں۔ یہ آپ کے مقام پر پانچوں نمازوں کے اوقات دکھاتی ہے، ہر نماز کا وقت شروع ہوتے ہی اذان کی آواز سے اطلاع دیتی ہے اور قبلہ کی سمت بتاتی ہے۔",
+   "پاکستان، بھارت اور بنگلہ دیش میں نماز کے اوقات جامعہ علوم اسلامیہ کراچی کے طریقے سے حساب کیے جاتے ہیں اور عصر کا وقت حنفی مسلک کے مطابق خود بخود منتخب ہوتا ہے۔ دوسرے ممالک میں وہاں کا سرکاری طریقہ استعمال ہوتا ہے۔"
+  ],
+  "sections": [
+   {
+    "head": "نماز کے اوقات اور اذان کی اطلاع",
+    "items": [
+     "اگلی نماز تک الٹی گنتی: فجر، طلوع آفتاب، ظہر، عصر، مغرب، عشاء",
+     "ہر نماز کے لیے: اذان کی آواز، خاموش اطلاع یا بند",
+     "نماز سے پہلے یاد دہانی (پہلے سے 45 منٹ) اور اقامت کی یاد دہانی",
+     "مکمل اذان، مختصر اذان، نے، قانون اور بربط کی آوازیں، یا فون کی اپنی آواز",
+     "اپنی مسجد کے مطابق ہر وقت کو منٹوں میں آگے پیچھے کریں",
+     "20 سے زیادہ حساب کے طریقے؛ ایک بار ڈاؤن لوڈ کے بعد اوقات انٹرنیٹ کے بغیر بھی دکھتے ہیں"
+    ]
+   },
+   {
+    "head": "ویجیٹ اور نوٹیفکیشن پینل",
+    "items": [
+     "ہوم اسکرین کے لیے نماز کے اوقات کا بڑا اور چھوٹا ویجیٹ",
+     "نوٹیفکیشن پینل میں الٹی گنتی اور چھ اوقات"
+    ]
+   },
+   {
+    "head": "قرآن مجید",
+    "items": [
+     "مصحف کے صفحات، سورتوں اور پاروں کی فہرست، نام سے تلاش",
+     "اردو ترجمہ اور تفسیر، لفظ بہ لفظ معنی",
+     "سورتیں سنیں، پس منظر اور لاک اسکرین پر بھی",
+     "انٹرنیٹ کے بغیر قرآن پڑھنے کے لیے صفحات ڈاؤن لوڈ کریں",
+     "ختم قرآن کا منصوبہ: مدت چنیں اور روزانہ کے صفحات دیکھیں",
+     "آیات پر نوٹس؛ جمعہ کے دن سورۃ الکہف کی یاد دہانی"
+    ]
+   },
+   {
+    "head": "قبلہ رخ",
+    "items": [
+     "قبلہ کمپاس جو بتاتا ہے کتنا مڑنا ہے اور کعبہ کی طرف رخ ہونے پر تھرتھراتا ہے",
+     "قبلہ کا زاویہ، مکہ تک فاصلہ اور قبلہ کا وقت"
+    ]
+   },
+   {
+    "head": "رمضان",
+    "items": [
+     "سحری و افطاری کا ٹائم ٹیبل، افطار اور سحری تک الٹی گنتی",
+     "سحری کی یاد دہانی، افطار کی دعا اور روزوں کا حساب",
+     "اسلامی تہوار اور ہجری کیلنڈر"
+    ]
+   },
+   {
+    "head": "نماز کا ریکارڈ، قضا اور تسبیح",
+    "items": [
+     "پڑھی ہوئی نمازوں پر نشان لگائیں، اپنا سلسلہ قائم رکھیں، ماہانہ اعداد و شمار دیکھیں",
+     "قضا نمازوں اور روزوں کا شمار",
+     "ڈیجیٹل تسبیح: 33، 99 یا لامحدود، نماز کے بعد کے اذکار",
+     "آج کی آیت اور اللہ کے 99 نام (اسماء الحسنیٰ)",
+     "زکوٰۃ کیلکولیٹر اور ہجری تاریخ کنورٹر"
+    ]
+   },
+   {
+    "head": "رازداری",
+    "items": [
+     "کوئی اشتہار، ٹریکر یا اکاؤنٹ نہیں",
+     "آپ کا نماز کا ریکارڈ آپ کے فون میں رہتا ہے، ہمیں نہیں بھیجا جاتا",
+     "اوقات اور موسم کی سروسز کو صرف تخمینی مقام ملتا ہے؛ آپ مقام کی اجازت کے بغیر اپنا شہر خود بھی چن سکتے ہیں"
+    ]
+   }
+  ],
+  "copy": {
+   "home": [
+    "نماز کے اوقات\nایک نظر میں",
+    "ہر روز اگلی نماز تک الٹی گنتی",
+    "اگلی نماز تک الٹی گنتی"
+   ],
+   "glance": [
+    "اگلی نماز\nہمیشہ نظروں کے سامنے",
+    "ہوم اسکرین ویجیٹ اور نوٹیفکیشن پینل"
+   ],
+   "alerts": [
+    "ہر نماز کے لیے\nالگ اطلاع",
+    "اذان، بانسری، قانون یا آپ کی اپنی آواز"
+   ],
+   "ram": [
+    "رمضان میں\nافطار کی الٹی گنتی",
+    "سحری کی یاد دہانی، نظام الاوقات اور روزوں کا ریکارڈ",
+    "نظام الاوقات اور روزوں کا ریکارڈ"
+   ],
+   "quran": [
+    "قرآن مجید\nترجمے کے ساتھ",
+    "جہاں چھوڑا تھا وہیں سے پڑھیں، یا سنیں",
+    "پڑھیں یا سورت بہ سورت سنیں"
+   ],
+   "qibla": [
+    "قبلے کی سمت\nآسانی سے",
+    "قطب نما، قبلے کا زاویہ اور مکہ تک فاصلہ",
+    "قطب نما اور مکہ تک فاصلہ"
+   ],
+   "stats": [
+    "نماز کا ریکارڈ\nاور اعداد و شمار",
+    "ماہانہ کیلنڈر اور ہر نماز کے اعداد و شمار",
+    "قضا نمازوں کے کاؤنٹر کے ساتھ"
+   ],
+   "qada": [
+    "قضا نمازوں کا\nکاؤنٹر",
+    "دیکھیں کتنی باقی ہیں، ادا کر کے کم کریں"
+   ],
+   "dhikr": [
+    "ذکر اور\nتسبیح کاؤنٹر",
+    "33، 99 یا لامحدود؛ نماز کے بعد کی تسبیح",
+    "گننے کے لیے اسکرین کو چھوئیں"
+   ],
+   "line": [
+    "نماز کے اوقات · قبلہ · قرآن",
+    "اشتہارات نہیں · اکاؤنٹ کی ضرورت نہیں"
+   ]
+  },
+  "youtube": "f5pd1AyMAbU"
+ },
+ "uz": {
+  "title": "Ezangâh: Namoz vaqtlari, azon",
+  "short": "Namoz vaqtlari, azon bildirishnomasi, qibla, Qurʼon va zikr. Reklamasiz.",
+  "intro": [
+   "Ezangâh — reklamasiz va hisob talab qilmaydigan namoz vaqtlari ilovasi. U siz turgan joyda besh vaqt namoz vaqtlarini koʻrsatadi, har bir namoz vaqti kirganda azon bilan xabar beradi va qibla tomonini aniqlaydi.",
+   "Oʻzbekiston va Markaziy Osiyoda asr vaqti Hanafiy mazhabiga koʻra avtomatik tanlanadi. Boshqa davlatlarda oʻsha davlatning rasmiy hisoblash usuli qoʻllaniladi."
+  ],
+  "sections": [
+   {
+    "head": "NAMOZ VAQTLARI VA AZON",
+    "items": [
+     "Keyingi namozgacha qolgan vaqt: Bomdod, Quyosh, Peshin, Asr, Shom, Xufton",
+     "Har bir namoz uchun: azon ovozi, ovozsiz bildirishnoma yoki oʻchiq",
+     "Namozdan oldin eslatma (odatda 45 daqiqa) va takbir eslatmasi",
+     "Toʻliq azon, qisqa azon, nay, qonun va arfa ovozlari yoki telefoningizdagi ovoz",
+     "Har bir vaqtni masjidingizga moslab daqiqalab surish",
+     "20 dan ortiq hisoblash usuli; yuklangandan keyin vaqtlar internetsiz ham koʻrinadi"
+    ]
+   },
+   {
+    "head": "VIDJET VA BILDIRISHNOMA PANELI",
+    "items": [
+     "Bosh ekran uchun katta va kichik namoz vaqtlari vidjeti",
+     "Bildirishnoma panelida qolgan vaqt va olti vaqt"
+    ]
+   },
+   {
+    "head": "QURʼONI KARIM",
+    "items": [
+     "Mushaf sahifalari, suralar va poralar roʻyxati, nom boʻyicha qidiruv",
+     "Koʻp tillardagi tarjima va tafsirlar, soʻz maʼnolari",
+     "Kun oyati Alouddin Mansur tarjimasida",
+     "Suralarni tinglash, fonda va qulf ekranida ham",
+     "Qurʼonni internetsiz oʻqish uchun sahifalarni yuklab olish",
+     "Xatm rejasi: muddatni tanlang, kunlik sahifalaringizni koʻring",
+     "Oyatlarga eslatmalar; juma kuni Kahf surasi"
+    ]
+   },
+   {
+    "head": "QIBLA",
+    "items": [
+     "Qibla kompasi qancha burilish kerakligini aytadi va Kaʼbaga qaraganingizda titraydi",
+     "Qibla burchagi, Makkagacha masofa va qibla vaqti"
+    ]
+   },
+   {
+    "head": "RAMAZON",
+    "items": [
+     "Ramazon taqvimi (saharlik va iftorlik vaqtlari), iftor va saharlikkacha qolgan vaqt",
+     "Saharlik eslatmasi, iftorlik duosi va roʻza hisobi",
+     "Islomiy bayramlar va hijriy taqvim"
+    ]
+   },
+   {
+    "head": "NAMOZ HISOBI, QAZO VA ZIKR",
+    "items": [
+     "Oʻqigan namozlaringizni belgilang, ketma-ketlikni saqlang, oylik statistikani koʻring",
+     "Qazo namoz va roʻzalar hisoblagichi",
+     "Elektron tasbeh: 33, 99 yoki cheksiz, namozdan keyingi zikrlar",
+     "Allohning 99 ismi (Asmoul-husno)",
+     "Zakot kalkulyatori va hijriy sana oʻgirgich"
+    ]
+   },
+   {
+    "head": "MAXFIYLIK",
+    "items": [
+     "Reklama, kuzatuvchi va hisob yoʻq",
+     "Namoz hisobingiz telefoningizda qoladi, bizga yuborilmaydi",
+     "Vaqt va ob-havo xizmatlari faqat taxminiy joylashuvni oladi; joylashuv ruxsatisiz shahringizni oʻzingiz tanlashingiz ham mumkin"
+    ]
+   }
+  ],
+  "copy": {
+   "home": [
+    "Namoz vaqtlari\nbir qarashda",
+    "Keyingi namozgacha qolgan vaqt, har kuni",
+    "Keyingi namozgacha qolgan vaqt"
+   ],
+   "glance": [
+    "Keyingi namoz\ndoim koʻz oldingizda",
+    "Bosh ekran vidjeti va bildirishnomalar paneli"
+   ],
+   "alerts": [
+    "Har bir namozga\nalohida eslatma",
+    "Azon, nay, qonun yoki oʻz ovozingiz"
+   ],
+   "ram": [
+    "Ramazonda\niftorgacha sanoq",
+    "Saharlik eslatmasi, taqvim va roʻza hisobi",
+    "Taqvim va roʻza hisobi"
+   ],
+   "quran": [
+    "Qurʼoni karim\ntarjimasi bilan",
+    "Toʻxtagan joyingizdan davom eting yoki tinglang",
+    "Oʻqing yoki sura-sura tinglang"
+   ],
+   "qibla": [
+    "Qiblani\noson toping",
+    "Kompas, qibla burchagi va Makkagacha masofa",
+    "Kompas va Makkagacha masofa"
+   ],
+   "stats": [
+    "Namoz hisobi\nva statistika",
+    "Oylik taqvim va har bir namoz statistikasi",
+    "Qazo namozlar hisoblagichi bilan"
+   ],
+   "qada": [
+    "Qazo namozlar\nhisoblagichi",
+    "Qolganini koʻring, oʻqiganingiz sari kamaytiring"
+   ],
+   "dhikr": [
+    "Zikr va\ntasbeh hisoblagichi",
+    "33, 99 yoki cheksiz; namozdan keyingi tasbeh",
+    "Sanash uchun ekranga teging"
+   ],
+   "line": [
+    "Namoz vaqtlari · Qibla · Qurʼon",
+    "Reklamasiz · Hisob shart emas"
+   ]
+  },
+  "youtube": ""
+ }
+}
